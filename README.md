@@ -1,4 +1,6 @@
-## Hi there 👋
+## Hi, I'm Sten! 
+
+A GIS Specialist with the Bureau of Land Management, Idaho.
 
 <!--
 **Geogrufy/Geogrufy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
