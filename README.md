@@ -2,6 +2,9 @@
 
 A GIS Specialist with the Bureau of Land Management, Idaho.
 
+- 🔭 I’m currently working on custom geoprocessing tools and print services within ArcGIS Enterprise
+- 🌱 I’m currently learning to use pandas, arcpy and matplotlib Python libraries
+- 🤔 I’m looking for help with designing customized reports with ReportLab
 <!--
 **Geogrufy/Geogrufy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
